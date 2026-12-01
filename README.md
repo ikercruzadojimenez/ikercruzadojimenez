@@ -9,7 +9,7 @@ My formal degree in 3D Animation and Modeling gives me a strong visual and spati
 -  **Dual Higher Technician Degree:** Multiplatform Application Development (DAM) & 3D Animation, Modeling and Interactive Environments
 -  Focused on **Java, Kotlin, C#, SQL, and Web Development (HTML, CSS, JS)**
 -  Trained in **3D Modeling & Animation** (Blender, ZBrush, Substance Painter, Maya)
--  Building **Modgram** (a cross-platform fashion PWA with Supabase) and **gmAIl** (a personal productivity & job-search assistant)
+-  Building **Spritke** (a pixel art & sprite animation editor in C#), **Modgram** (a cross-platform fashion PWA with Supabase) and **gmAIl** (a personal productivity & job-search assistant)
 -  Reach me at: **iker.cruzado.jimenez.dev@gmail.com**
 
 ---
@@ -20,6 +20,8 @@ My formal degree in 3D Animation and Modeling gives me a strong visual and spati
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![XAML](https://img.shields.io/badge/XAML-0C54C2?style=for-the-badge&logo=xaml&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -44,6 +46,7 @@ My formal degree in 3D Animation and Modeling gives me a strong visual and spati
 
 ### Featured Projects
 
+- **[Spritke](https://github.com/ikercruzadojimenez/Spritke)** — Professional pixel art and sprite animation editor for the desktop, built with C# (.NET 8), Avalonia UI and SkiaSharp: layers, color ramps, tilemap preview and a frame-by-frame animation timeline with onion skinning (commercial project, private source code).
 - **Modgram** — Cross-platform fashion Progressive Web App (PWA) built with HTML, CSS, JavaScript, and Supabase (PostgreSQL + Row Level Security).
 - **Java Desktop GUIs** — Interactive desktop applications built with Java Swing and NetBeans focusing on event-driven architecture and clean layouts.
 - **[gmAIl](https://github.com/ikercruzadojimenez/gmAIl)** — Cross-platform personal productivity and job-search assistant built with Flutter (Android & Windows).
