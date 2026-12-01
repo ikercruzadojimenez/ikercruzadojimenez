@@ -46,7 +46,7 @@ My formal degree in 3D Animation and Modeling gives me a strong visual and spati
 
 ### Featured Projects
 
-- **[Spritke](https://github.com/ikercruzadojimenez/Spritke)** — Professional pixel art and sprite animation editor for the desktop, built with C# (.NET 8), Avalonia UI and SkiaSharp: layers, color ramps, tilemap preview and a frame-by-frame animation timeline with onion skinning (commercial project, private source code).
+- **[Spritke](https://github.com/ikercruzadojimenez/Spritke)** — Professional pixel art and sprite animation editor for the desktop, built with C# (.NET 8), Avalonia UI and SkiaSharp. Commercial project, private source code.
 - **Modgram** — Cross-platform fashion Progressive Web App (PWA) built with HTML, CSS, JavaScript, and Supabase (PostgreSQL + Row Level Security).
 - **Java Desktop GUIs** — Interactive desktop applications built with Java Swing and NetBeans focusing on event-driven architecture and clean layouts.
 - **[gmAIl](https://github.com/ikercruzadojimenez/gmAIl)** — Cross-platform personal productivity and job-search assistant built with Flutter (Android & Windows).
