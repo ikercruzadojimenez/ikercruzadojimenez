@@ -9,7 +9,7 @@ My formal degree in 3D Animation and Modeling gives me a strong visual and spati
 -  **Dual Higher Technician Degree:** Multiplatform Application Development (DAM) & 3D Animation, Modeling and Interactive Environments
 -  Focused on **Java, Kotlin, C#, SQL, and Web Development (HTML, CSS, JS)**
 -  Trained in **3D Modeling & Animation** (Blender, ZBrush, Substance Painter, Maya)
--  Building **Modgram** (a cross-platform fashion PWA with Supabase) and **gmAIl** (a personal productivity & job-search assistant)
+-  Building **Spritke** (a pixel art & sprite animation editor in C#), **Modgram** (a cross-platform fashion PWA with Supabase) and **gmAIl** (a personal productivity & job-search assistant)
 -  Reach me at: **iker.cruzado.jimenez.dev@gmail.com**
 
 ---
@@ -44,6 +44,7 @@ My formal degree in 3D Animation and Modeling gives me a strong visual and spati
 
 ### Featured Projects
 
+- **[Spritke](https://github.com/ikercruzadojimenez/Spritke)** — Professional pixel art and sprite animation editor for the desktop, built with C# (.NET 8), Avalonia UI and SkiaSharp: layers, color ramps, tilemap preview and a frame-by-frame animation timeline with onion skinning (commercial project, private source code).
 - **Modgram** — Cross-platform fashion Progressive Web App (PWA) built with HTML, CSS, JavaScript, and Supabase (PostgreSQL + Row Level Security).
 - **Java Desktop GUIs** — Interactive desktop applications built with Java Swing and NetBeans focusing on event-driven architecture and clean layouts.
 - **[gmAIl](https://github.com/ikercruzadojimenez/gmAIl)** — Cross-platform personal productivity and job-search assistant built with Flutter (Android & Windows).
